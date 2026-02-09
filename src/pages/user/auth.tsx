@@ -9,7 +9,6 @@ export default function Auth() {
       </Head>
 
       <div className="w-full max-w-md">
-        {/* Logo/Brand */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-indigo-600 text-white shadow-lg shadow-indigo-200 mb-4">
             <span className="text-2xl font-bold">P.</span>
@@ -18,7 +17,6 @@ export default function Auth() {
           <p className="text-slate-500 mt-2">Please sign in to access your portal</p>
         </div>
 
-        {/* Auth Card */}
         <div className="bg-white rounded-3xl border border-slate-200 p-8 shadow-xl shadow-slate-200/50">
           <div className="space-y-4">
             <button
@@ -64,7 +62,6 @@ export default function Auth() {
           </div>
         </div>
 
-        {/* Footer */}
         <p className="text-center text-slate-500 mt-8 text-sm">
           Having trouble?{' '}
           <a href="#" className="text-indigo-600 font-semibold hover:underline">

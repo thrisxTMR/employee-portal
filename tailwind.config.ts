@@ -18,6 +18,38 @@ const config: Config = {
         '5xl': ['36px', { lineHeight: '36px' }],
         '6xl': ['42px', { lineHeight: '42px' }],
       },
+      colors: {
+        primary: {
+          50: '#edf3ff',
+          100: '#d6e4ff',
+          200: '#adc8ff',
+          300: '#84a9ff',
+          400: '#5c8cff',
+          500: '#3366ff',
+          600: '#0047AB',
+          700: '#003a8c',
+          800: '#002c6d',
+          900: '#001f4d',
+        },
+
+        text: {
+          primary: '#1c1c1c',
+          secondary: '#4b5563',
+          muted: '#6b7280',
+          inverse: '#ffffff',
+        },
+
+        background: {
+          base: '#ffffff',
+          muted: '#f8fafc',
+          subtle: '#f1f5f9',
+        },
+
+        border: {
+          default: '#e5e7eb',
+          strong: '#d1d5db',
+        },
+      },
     },
   },
   plugins: [],

@@ -15,6 +15,7 @@ import {
   LogOut,
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import NavbarUser from './navbar_user';
 
 const sidebarItems = [
   { name: 'Main Dashboard', href: '/', icon: LayoutDashboard },
@@ -69,8 +70,10 @@ export default function Sidebar() {
       >
         <div className="flex flex-col h-full">
           <div className="flex items-center justify-between h-16 px-6 border-b border-slate-100">
-            {!isCollapsed && <span className="font-bold text-xl text-indigo-600">Portal.</span>}
-            {isCollapsed && <span className="font-bold text-xl text-indigo-600 truncate">P.</span>}
+            {!isCollapsed && (
+              <span className="font-bold text-xl text-primary-500">NabeBank Portal</span>
+            )}
+            {isCollapsed && <span className="font-bold text-xl text-primary-500 truncate">N.</span>}
             <button
               onClick={toggleSidebar}
               className="hidden lg:flex items-center justify-center p-1.5 rounded-lg hover:bg-slate-100 transition-colors"
@@ -79,7 +82,9 @@ export default function Sidebar() {
             </button>
           </div>
 
-          <nav className="flex-1 py-6 px-3 space-y-1">
+          <NavbarUser />
+
+          <nav className="flex-1 py-4 px-3 space-y-2">
             {sidebarItems.map((item) => {
               const isActive = router.pathname === item.href;
               const Icon = item.icon;
@@ -93,7 +98,7 @@ export default function Sidebar() {
                     'flex items-center rounded-lg transition-all duration-200 group relative',
                     isCollapsed ? 'justify-center p-3' : 'px-4 py-3 gap-3',
                     isActive
-                      ? 'bg-indigo-50 text-indigo-600'
+                      ? 'bg-indigo-50 text-primary-500'
                       : 'text-slate-500 hover:bg-slate-50 hover:text-slate-900'
                   )}
                 >
@@ -101,12 +106,12 @@ export default function Sidebar() {
                     size={20}
                     className={cn(
                       'shrink-0',
-                      isActive ? 'text-indigo-600' : 'group-hover:text-slate-900'
+                      isActive ? 'text-primary-500' : 'group-hover:text-slate-900'
                     )}
                   />
 
                   {!isCollapsed && (
-                    <span className="font-medium whitespace-nowrap overflow-hidden text-ellipsis">
+                    <span className="font-semibold whitespace-nowrap overflow-hidden text-ellipsis">
                       {item.name}
                     </span>
                   )}

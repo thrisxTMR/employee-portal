@@ -1,5 +1,5 @@
 import React, { ReactNode } from 'react';
-import Sidebar from './Sidebar';
+import Sidebar from './sidebar/';
 import Head from 'next/head';
 
 interface LayoutProps {
