@@ -1,8 +1,18 @@
-@import "tailwindcss";
+@import 'tailwindcss';
+@config "../../tailwind.config.ts";
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #1c1c1c;
+  --sidebar-width: 256px;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Variable.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
 }
 
 @theme inline {
@@ -19,8 +29,60 @@
   }
 }
 
+@layer typography {
+  .ty-xxs {
+    @apply text-xs-2;
+  }
+
+  .ty-xs {
+    @apply text-xs;
+  }
+
+  .ty-sm {
+    @apply text-sm;
+  }
+
+  .ty-base {
+    @apply text-base;
+  }
+
+  .ty-md {
+    @apply text-md;
+  }
+
+  .title {
+    @apply text-lg;
+  }
+
+  h5 {
+    @apply text-xl;
+  }
+
+  h4 {
+    @apply text-2xl;
+  }
+
+  h3 {
+    @apply text-3xl;
+  }
+
+  h2 {
+    @apply text-4xl;
+  }
+
+  h1 {
+    @apply text-5xl;
+  }
+
+  .h0 {
+    @apply text-6xl;
+  }
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 14px;
 }
