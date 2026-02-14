@@ -1,6 +1,8 @@
+'use client';
+
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/router';
+import { usePathname } from 'next/navigation';
 import {
   LayoutDashboard,
   User,
@@ -29,7 +31,7 @@ const sidebarItems = [
 export default function Sidebar() {
   const [isCollapsed, setIsCollapsed] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
-  const router = useRouter();
+  const pathname = usePathname();
 
   const toggleSidebar = () => {
     const newState = !isCollapsed;
@@ -86,7 +88,7 @@ export default function Sidebar() {
 
           <nav className="flex-1 py-4 px-3 space-y-2">
             {sidebarItems.map((item) => {
-              const isActive = router.pathname === item.href;
+              const isActive = pathname === item.href;
               const Icon = item.icon;
 
               return (
