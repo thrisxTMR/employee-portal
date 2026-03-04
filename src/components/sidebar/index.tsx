@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import { signOut } from 'next-auth/react';
 import { usePathname } from 'next/navigation';
 import {
   LayoutDashboard,
@@ -130,6 +131,7 @@ export default function Sidebar() {
 
           <div className="p-3 border-t border-slate-100">
             <button
+              onClick={() => signOut({ callbackUrl: '/user/auth' })}
               className={cn(
                 'flex items-center w-full rounded-lg transition-all duration-200 text-slate-500 hover:bg-red-50 hover:text-red-600 group relative',
                 isCollapsed ? 'justify-center p-3' : 'px-4 py-3 gap-3'
