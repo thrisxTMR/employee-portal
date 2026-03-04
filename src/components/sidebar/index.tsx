@@ -70,7 +70,7 @@ export default function Sidebar() {
           isMobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
         )}
       >
-        <div className="flex flex-col h-full">
+        <div className="flex flex-col h-full gap-4">
           <div className="flex items-center justify-between h-16 px-6 border-b border-slate-100">
             {!isCollapsed && (
               <span className="font-bold text-xl text-primary-500">NabeBank Portal</span>
@@ -98,9 +98,9 @@ export default function Sidebar() {
                   onClick={() => setIsMobileOpen(false)}
                   className={cn(
                     'flex items-center rounded-lg transition-all duration-200 group relative',
-                    isCollapsed ? 'justify-center p-3' : 'px-4 py-3 gap-3',
+                    isCollapsed ? 'justify-center p-3' : 'px-4 py-3 gap-4',
                     isActive
-                      ? 'bg-indigo-50 text-primary-500'
+                      ? 'bg-indigo-50 text-primary-500 font-semibold'
                       : 'text-slate-500 hover:bg-slate-50 hover:text-slate-900'
                   )}
                 >
@@ -113,7 +113,7 @@ export default function Sidebar() {
                   />
 
                   {!isCollapsed && (
-                    <span className="font-semibold whitespace-nowrap overflow-hidden text-ellipsis">
+                    <span className="whitespace-nowrap overflow-hidden text-ellipsis">
                       {item.name}
                     </span>
                   )}
